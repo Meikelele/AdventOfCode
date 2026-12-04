@@ -1,0 +1,11 @@
+# Zależności
+node_modules/
+
+# Skompilowany kod TypeScript (jeśli masz folder dist lub build)
+dist/
+build/
+
+# Pliki systemowe i IDE (opcjonalnie)
+.DS_Store
+.idea/
+.vscode/
